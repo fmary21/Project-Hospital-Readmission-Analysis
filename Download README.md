@@ -93,10 +93,5 @@ hospital-readmission-analysis/
 - Repeated `patient_nbr` values represent distinct encounters and should not automatically be removed.
 - Results describe the available dataset only; they do not establish clinical causes or predict individual risk.
 
-## Future Work
-- Complete and publish the Power BI `.pbix` dashboard and screenshots.
-- Add SQL scripts used for KPI calculations and EDA.
-- Document verified clinical code mappings and record final dashboard findings.
-
 ## Project Focus
 **Data Analyst contribution:** data profiling, SQL-based EDA, metric definition, Power BI measure design, and interpreting readmission patterns for a general audience.
