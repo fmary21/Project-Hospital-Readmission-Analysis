@@ -10,18 +10,6 @@ Across 58 countries, 10 points higher food inflation goes with diet cost growing
 Diet cost and affordability move together within each country (r above 0.9), but with 7–8 trending observations this is descriptive, not causal.
 Data
 
-### Indicator	Source	Years
-
-Cost of a healthy diet (PPP $/person/day)	FAO / World Bank via Our World in Data	2017–2024
-Share who cannot afford a healthy diet	FAO / World Bank via OWID	2017–2024
-Prevalence of undernourishment	FAO via OWID	2000–2024
-Food price anomalies (IFPA)	FAO via OWID	2010–2025
-Consumer price inflation	World Bank via OWID	1960–2025
-Unemployment rate; employment by sector	ILO modelled via OWID	1991–2025
-GDP per capita (current US$)	World Bank via FRED	2010–2025
-Agriculture value added (% of GDP)	World Bank NV.AGR.TOTL.ZS (secondary republication; verify at data.worldbank.org)	2010–2025
-Real-time food price inflation (monthly)	World Bank Real-Time Food Prices	2007–Nov 2026
-
 ### Method
 Clean. Entities are typed as country or aggregate from ISO codes. Rows without a code are dropped and logged. No duplicate country-year keys exist.
 Join. All tables are joined on ISO3 code + year, never on country name (names differ across sources).
