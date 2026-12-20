@@ -11,6 +11,7 @@ Diet cost and affordability move together within each country (r above 0.9), but
 Data
 
 ### Indicator	Source	Years
+
 Cost of a healthy diet (PPP $/person/day)	FAO / World Bank via Our World in Data	2017–2024
 Share who cannot afford a healthy diet	FAO / World Bank via OWID	2017–2024
 Prevalence of undernourishment	FAO via OWID	2000–2024
@@ -20,19 +21,6 @@ Unemployment rate; employment by sector	ILO modelled via OWID	1991–2025
 GDP per capita (current US$)	World Bank via FRED	2010–2025
 Agriculture value added (% of GDP)	World Bank NV.AGR.TOTL.ZS (secondary republication; verify at data.worldbank.org)	2010–2025
 Real-time food price inflation (monthly)	World Bank Real-Time Food Prices	2007–Nov 2026
-
-### Repository contents
-
-├── zambia_nigeria_food_prices_analysis.xlsx     # main deliverable
-├── zambia_nigeria_food_prices_cleaning.xlsx     # earlier version, before GDP/agriculture/real-time prices
-├── zimbabwe_south_africa_food_prices_cleaning.xlsx  # first country pair (limited diet data)
-├── food_prices_health_data_model.xlsx           # all-country panel (data model + cleaning log)
-├── csv/                                         # all-country tables: panel, long fact, dimensions, log
-├── data/                                        # supplementary GDP and agriculture CSVs
-└── scripts/
-    ├── build_global_panel.py                    # cleans/joins all countries (pandas)
-    └── build_zambia_nigeria_workbook.py         # builds the formula-driven Excel workbook
-
 
 ### Method
 Clean. Entities are typed as country or aggregate from ISO codes. Rows without a code are dropped and logged. No duplicate country-year keys exist.
